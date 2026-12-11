@@ -1,0 +1,274 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background: #202020;
+  color: rgb(255, 255, 255);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.streifen {
+  height: 40px;
+  background-color:rgb(10, 0, 69);
+  padding: 10px 20px;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.footer {
+  height: 30px;
+  background-color: rgb(10, 0, 69);
+  padding: 10px 15px;
+  box-sizing: border-box;
+  width: 100%;
+  margin-top: auto;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+}
+
+.überschrift {
+  margin-top: 10px;
+  color: rgb(255, 255, 255);
+  text-align: center;
+  font-size: 4rem;
+}
+
+.main_überschrift {
+  color: rgb(255, 255, 255);
+  text-align: center;
+  font-size: 2rem;
+}
+
+.gewinner {
+  margin: 30px auto;
+  background: #303030;
+  color: #e5e5e5;
+  border: 1px solid #505050;
+  border-radius: 24px;
+  padding: 24px 20px;
+  max-width: 598px;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.gewinner h1 {
+  margin-bottom: 18px;
+}
+
+.gewinner h2 {
+  margin-bottom: 18px;
+  color: rgb(0, 0, 0);
+}
+
+.gewinner p {
+  margin-bottom: 18px;
+  color: rgb(0, 0, 0);
+}
+
+.tournament-info {
+  margin: 30px auto;
+  background: #303030;
+  color: #e5e5e5;
+  border: 1px solid #505050;
+  border-radius: 24px;
+  padding: 24px 20px;
+  max-width: 598px;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.tournament-info h3 {
+  font-size: 20px;
+  margin-top: 0;
+  margin-bottom: 18px;
+  color: rgb(255, 0, 255);
+}
+
+.tournament-info h4 {
+  font-size: 16px;
+  margin-bottom: 12px;
+  color: rgb(177, 0, 177)
+}
+
+.tournament-info p {
+  margin-bottom: 18px;
+}
+
+.tournament-info ol {
+  padding-left: 24px;
+  margin-bottom: 20px;
+}
+
+.tournament-info li {
+  padding-left: 2px;
+}
+
+.tournament-info strong {
+  display: block;
+  margin-top: 18px;
+  color: Red
+}
+
+.next_event-info {
+  margin: 30px auto;
+  background: #303030;
+  color: #e5e5e5;
+  border: 1px solid #505050;
+  border-radius: 24px;
+  padding: 24px 20px;
+  max-width: 598px;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.home_btn {
+  background-color: #ffe6b5;
+  font-size: 1rem;
+  color: rgb(0, 0, 0);
+  padding: 5px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.zufallsgenerator_btn {
+  background-color: #ffe6b5;
+  font-size: 1rem;
+  color: rgb(0, 0, 0);
+  padding: 5px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.gewinner_btn {
+  background-color: #ffe6b5;
+  font-size: 1rem;
+  color: rgb(0, 0, 0);
+  padding: 5px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+
+h1 {
+  font-size: 3rem;
+  color: #000000;
+  text-align: center;
+  justify-content: center;
+  margin-top: 1rem;
+}
+
+h2 {
+  font-size: 2rem;
+  color: #000000;
+  text-align: center;
+  justify-content: center;
+  margin-top: 1rem;
+}
+
+h3 {
+  font-size: 2rem;
+  color: #000000;
+  text-align: center;
+  justify-content: center;
+  margin-top: 1rem;
+}
+
+.hall-of-fame {
+    max-width: 850px;
+    width: 90%;
+    margin: 50px auto;
+    color: white;
+    font-family: sans-serif;
+    text-align: center;
+}
+
+.hall-of-fame h1 {
+    font-size: 32px;
+    color: #f5d477;
+    letter-spacing: 3px;
+}
+
+.hof-subtitle {
+    color: #a99bcB;
+    letter-spacing: 3px;
+    font-size: 12px;
+}
+
+.champion {
+    background: linear-gradient(135deg, #332a1d, #24201a);
+    border: 1px solid #b9974b;
+    border-radius: 20px;
+    padding: 30px;
+    margin: 35px 0;
+}
+
+.crown {
+    font-size: 50px;
+}
+
+.champion h2 {
+    color: #f5d477;
+    font-size: 27px;
+}
+
+.champion span {
+    color: #d6b85d;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.champion p {
+    color: #aaa;
+}
+
+.winners {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.winner {
+    background: #292929;
+    border: 1px solid #444;
+    border-radius: 15px;
+    padding: 20px;
+}
+
+.winner span {
+    font-size: 30px;
+}
+
+.winner h3 {
+    color: #e5d6ad;
+}
+
+.winner p {
+    color: #999;
+    font-size: 13px;
+}
+
+@media (max-width: 500px) {
+    .winners {
+        grid-template-columns: 1fr;
+    }
+}
+
+.footer {
+    height: 30px;
+    background-color: rgb(10, 0, 69);
+    padding: 10px 15px;
+    box-sizing: border-box;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
